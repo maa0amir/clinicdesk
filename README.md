@@ -1,6 +1,6 @@
-# ClinicDesk landing page
+# ClinicArc landing page
 
-Static single-page site for ClinicDesk, the clinic desk app for a one-doctor clinic.
+Static single-page site for ClinicArc, the clinic desk app for a one-doctor clinic.
 Served by GitHub Pages from `main` (root): https://maa0amir.github.io/clinicdesk/
 
 ## Files
@@ -8,7 +8,7 @@ Served by GitHub Pages from `main` (root): https://maa0amir.github.io/clinicdesk
 - `privacy.html` — privacy policy, served at `/privacy`
 - `style.css`, `main.js` — styles, and the small script (sticky header, reveal on scroll)
 - `screen-1..6.webp` — store screenshots, cropped out of the Play bundle's own frames
-- `clinicdesk-1.4.apk` — the Android build the download button serves
+- `clinicarc-1.6.apk` — the Android build the download button serves
 - `og-image.png` — social preview card (referenced by absolute URL in `index.html`)
 - `inter-latin*.woff2` — self-hosted Inter, so the page needs no font CDN
 
@@ -35,6 +35,6 @@ Pages rebuilds on its own in under a minute; no extra step.
 - The social preview image URL in `index.html` is absolute and tied to
   `maa0amir.github.io/clinicdesk`. If the site moves to its own domain, update
   `og:image`, `og:url` and the canonical paths.
-- The download button serves `clinicdesk-1.4.apk` from this repo. When a new build ships,
+- The download button serves `clinicarc-1.6.apk` from this repo. When a new build ships,
   replace that file (keep the name or update the three links in `index.html` and
   `privacy.html`) and the size line in the hero if it changes.
